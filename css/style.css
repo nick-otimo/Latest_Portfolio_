@@ -9590,8 +9590,8 @@ a.text-dark:hover, a.text-dark:focus {
 
 .portfolio-name,
 .portfolio-role {
-  font-family: "Courier New", Courier, monospace !important;
-  letter-spacing: 0.02em;
+  font-family: inherit !important;
+  letter-spacing: normal;
 }
 
 .portfolio-footer-wrap {
